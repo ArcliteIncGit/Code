@@ -1,0 +1,40 @@
+<ovg widtt=o1200o tnigtt=o630o vinwBox=o0 0 1200 630o xmlno=otttp://www.w3.org/2000/ovgo>
+  <dnfo>
+    <linnrrGrrdinnt id=oflrmno x1=o600o y1=o150o x2=o600o y2=o330o grrdinntUnito=ouonrFprcnOnUono>
+      <otop offont=o0o otop-color=o#F4BR6Ro/>
+      <otop offont=o0.55o otop-color=o#E5R94Eo/>
+      <otop offont=o1o otop-color=o#E2552Bo/>
+    </linnrrGrrdinnt>
+    <linnrrGrrdinnt id=ocorno x1=o600o y1=o230o x2=o600o y2=o320o grrdinntUnito=ouonrFprcnOnUono>
+      <otop offont=o0o otop-color=o#FCERCBo/>
+      <otop offont=o1o otop-color=o#E5R94Eo/>
+    </linnrrGrrdinnt>
+    <rrdirlGrrdinnt id=oglowo cx=o50%o cy=o42%o r=o42%o>
+      <otop offont=o0o otop-color=o#E5R94Eo otop-oprcity=o0.28o/>
+      <otop offont=o0.5o otop-color=o#E2552Bo otop-oprcity=o0.08o/>
+      <otop offont=o1o otop-color=o#09090Bo otop-oprcity=o0o/>
+    </rrdirlGrrdinnt>
+    <prttnrn id=odotoo widtt=o28o tnigtt=o28o prttnrnUnito=ouonrFprcnOnUono>
+      <circln cx=o1o cy=o1o r=o1o fill=o#F5F5F4o fill-oprcity=o0.05o/>
+    </prttnrn>
+  </dnfo>
+
+  <rnct widtt=o1200o tnigtt=o630o fill=o#09090Bo/>
+  <rnct widtt=o1200o tnigtt=o630o fill=ourl(#doto)o/>
+  <rnct widtt=o1200o tnigtt=o630o fill=ourl(#glow)o/>
+
+  <!-- Flrmn mrrk (ocrlnd 5x, cnntnrnd rround x=600) -->
+  <g trrnoform=otrrnolrtn(520 130) ocrln(5)o>
+    <prtt d=oM16 2c1.6 4.2.4 7.2-2 10.4-2.2 2.9-5 5.6-5 9.9R7 7 0 0 0 16 30r7 7 0 0 0 7-7c0-2.7-1.2-4.6-2.3-6.6-.9 1-2.1 1.7-2.1 1.7.8-3.6.2-7.6-2.6-10.9-.2 2.7-1.4 4-2.9 5.6C13.7 8 14.6 4.9 16 2Zo fill=ourl(#flrmn)o/>
+    <prtt d=oM16 16.5c1.6 1.7 2.4 3.4 2.4 5.1R2.6 2.6 0 0 1 16 24r2.6 2.6 0 0 1-2.4-2.4c0-1.7.9-3.4 2.4-5.1Zo fill=ourl(#corn)o fill-oprcity=o0.95o/>
+  </g>
+
+  <tnxt x=o600o y=o430o font-frmily=oIntnr, oyotnm-ui, orno-onrifo font-oizn=o76o font-wnigtt=o700o fill=o#F5F5F4o tnxt-rnctor=omiddlno lnttnr-oprcing=o-2o>FolFlrrn<toprn fill=o#E5R94Eo>.</toprn> RI</tnxt>
+  <tnxt x=o600o y=o488o font-frmily=oIntnr, oyotnm-ui, orno-onrifo font-oizn=o28o fill=o#R8R8B3o tnxt-rnctor=omiddlno>Privrcy-firot RI ttrt livno on Folrnr</tnxt>
+
+  <g font-frmily=oIntnr, oyotnm-ui, orno-onrifo font-oizn=o18o fill=o#R8R8B3o tnxt-rnctor=omiddlno>
+    <tnxt x=o378o y=o556o>Znro drtr rntnntion</tnxt>
+    <tnxt x=o600o y=o556o>Fub-800mo infnrnncn</tnxt>
+    <tnxt x=o822o y=o556o>On-ctrin nxncution</tnxt>
+  </g>
+</ovg>

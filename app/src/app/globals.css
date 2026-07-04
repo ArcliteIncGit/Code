@@ -1,0 +1,291 @@
+@import "tailwindcss";
+
+/* ────────────────────────────────────────────────────────────────────────
+   ArcLite — Design System
+   A cohesive "ember/flare" identity: warm amber light against deep near-black.
+   Dark is the primary brand surface; light is a fully supported alternate.
+   ──────────────────────────────────────────────────────────────────────── */
+
+@theme {
+  /* ── Brand color ramp — the "flare": ember → amber → gold (mode-invariant) ── */
+  --color-flare-50: #FEF7EC;
+  --color-flare-100: #FCEACB;
+  --color-flare-200: #F8D293;
+  --color-flare-300: #F4BA6A;
+  --color-flare-400: #F0A94E;
+  --color-flare-500: #E5A94E;
+  --color-flare-600: #D2871F;
+  --color-flare-700: #A8650F;
+  --color-flare-800: #7C4A12;
+  --color-flare-900: #4A2C0B;
+  --color-ember: #E2552B; /* hotter accent for flame gradients */
+
+  /* ── Semantic tokens (DARK defaults — primary brand surface) ── */
+  --color-background: #09090B;
+  --color-foreground: #F5F5F4;
+  --color-muted-foreground: #6B6B7B;
+  --color-surface: #09090B;
+  --color-surface-card: #131316;
+  --color-surface-elevated: #1C1C21;
+  --color-surface-hover: #232329;
+  --color-border: #232329;
+  --color-border-strong: #34343C;
+  --color-primary: #F5F5F4;
+  --color-secondary: #A8A8B3;
+  --color-muted: #6B6B7B;
+  --color-accent: #E5A94E;
+  --color-accent-hover: #F0BA6A;
+  --color-accent-contrast: #1A1206; /* text on accent fills */
+  --color-success: #4ADE80;
+  --color-danger: #F87171;
+  --color-default: #232329; /* legacy alias for border */
+
+  /* ── Typography ── */
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+
+  /* Modular type scale (1.250 major-third-ish, tuned) */
+  --text-xs: 0.75rem;     --text-xs--line-height: 1rem;
+  --text-sm: 0.875rem;    --text-sm--line-height: 1.25rem;
+  --text-base: 1rem;      --text-base--line-height: 1.5rem;
+  --text-lg: 1.125rem;    --text-lg--line-height: 1.75rem;
+  --text-xl: 1.25rem;     --text-xl--line-height: 1.75rem;
+  --text-2xl: 1.5rem;     --text-2xl--line-height: 2rem;
+  --text-3xl: 1.875rem;   --text-3xl--line-height: 2.25rem;
+  --text-4xl: 2.25rem;    --text-4xl--line-height: 2.5rem;
+  --text-5xl: 3rem;       --text-5xl--line-height: 1.1;
+  --text-6xl: 3.75rem;    --text-6xl--line-height: 1.05;
+  --text-7xl: 4.5rem;     --text-7xl--line-height: 1.02;
+
+  /* ── Radius scale ── */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.75rem;
+
+  /* ── Elevation (dark-tuned) + signature flare glow ── */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.30);
+  --shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.40);
+  --shadow-lg: 0 12px 32px -8px rgb(0 0 0 / 0.50);
+  --shadow-xl: 0 24px 64px -16px rgb(0 0 0 / 0.60);
+  --shadow-glow: 0 0 0 1px rgb(229 169 78 / 0.12), 0 8px 40px -8px rgb(229 169 78 / 0.28);
+  --shadow-glow-sm: 0 0 24px -6px rgb(229 169 78 / 0.35);
+
+  /* ── Easing & timing ── */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ── Light theme overrides (specificity html.light beats :root) ── */
+html.light {
+  --color-background: #FBFAF8;
+  --color-foreground: #1A1A1F;
+  --color-muted-foreground: #8A8A96;
+  --color-surface: #FBFAF8;
+  --color-surface-card: #FFFFFF;
+  --color-surface-elevated: #FFFFFF;
+  --color-surface-hover: #F4F2EE;
+  --color-border: #E9E5DE;
+  --color-border-strong: #D9D3C8;
+  --color-primary: #1A1A1F;
+  --color-secondary: #55555F;
+  --color-muted: #8A8A96;
+  --color-accent: #C8821E;        /* darker for AA contrast on light */
+  --color-accent-hover: #A8650F;
+  --color-accent-contrast: #FFFFFF;
+  --color-success: #16A34A;
+  --color-danger: #DC2626;
+  --color-default: #E9E5DE;
+
+  --shadow-sm: 0 1px 2px 0 rgb(20 20 30 / 0.06);
+  --shadow-md: 0 4px 16px -4px rgb(20 20 30 / 0.10);
+  --shadow-lg: 0 12px 32px -8px rgb(20 20 30 / 0.12);
+  --shadow-xl: 0 24px 64px -16px rgb(20 20 30 / 0.16);
+  --shadow-glow: 0 0 0 1px rgb(200 130 30 / 0.16), 0 8px 40px -8px rgb(200 130 30 / 0.20);
+  --shadow-glow-sm: 0 0 24px -6px rgb(200 130 30 / 0.25);
+}
+
+/* ──────────────────────────────────────────────────────────────────────── */
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.4s var(--ease-out-expo), color 0.4s var(--ease-out-expo);
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--color-accent) 28%, transparent);
+  color: var(--color-primary);
+}
+
+/* Refined focus ring for keyboard users only */
+:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--color-accent) 70%, transparent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* Custom scrollbar — subtle, on-brand */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-strong) transparent;
+}
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-thumb {
+  background-color: var(--color-border-strong);
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-muted);
+  background-clip: content-box;
+}
+
+/* ── Brand utilities ───────────────────────────────────────────────────── */
+
+/* Gradient flame text — used sparingly for brand moments only */
+.text-flare {
+  background: linear-gradient(135deg, var(--color-ember) 0%, var(--color-flare-500) 50%, var(--color-flare-300) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* Signature ember glow halo (decorative; place behind content) */
+.flare-glow {
+  background: radial-gradient(
+    circle at center,
+    color-mix(in srgb, var(--color-accent) 38%, transparent) 0%,
+    color-mix(in srgb, var(--color-ember) 14%, transparent) 35%,
+    transparent 70%
+  );
+  filter: blur(8px);
+}
+
+/* Fine dotted grid — structural background texture */
+.bg-grid {
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--color-primary) 9%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 28px 28px;
+}
+
+/* Linear ruled grid (architectural) */
+.bg-grid-lines {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--color-primary) 5%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--color-primary) 5%, transparent) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Mask helpers to fade decorative backgrounds toward edges */
+.mask-radial-fade {
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 75%);
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 75%);
+}
+.mask-b-fade {
+  -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 60%, transparent 100%);
+}
+
+/* Subtle surface sheen for elevated cards */
+.card-sheen {
+  background-image: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--color-primary) 3%, transparent),
+    transparent 40%
+  );
+}
+
+/* Animated conic shimmer ring for premium "popular" highlights */
+.flare-ring {
+  position: relative;
+}
+.flare-ring::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: conic-gradient(
+    from var(--shimmer-angle, 0deg),
+    transparent 0%,
+    var(--color-accent) 12%,
+    var(--color-ember) 20%,
+    transparent 38%,
+    transparent 100%
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: flare-rotate 6s linear infinite;
+  pointer-events: none;
+}
+
+@property --shimmer-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes flare-rotate {
+  to { --shimmer-angle: 360deg; }
+}
+
+/* Marquee for logo/model strips */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 28s linear infinite;
+}
+
+/* Slow ambient pulse for glow elements */
+@keyframes ember-pulse {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.06); }
+}
+.animate-ember {
+  animation: ember-pulse 6s ease-in-out infinite;
+}
+
+/* Caret blink for streaming text */
+@keyframes caret-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.animate-caret { animation: caret-blink 1s step-end infinite; }
+
+/* Shimmer for skeleton loaders */
+@keyframes skeleton-shimmer {
+  100% { transform: translateX(100%); }
+}
+
+/* ── Reduced motion: honor user preference globally ── */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
