@@ -3,7 +3,7 @@
 import React from 'react';
 
 interface ChatMessageProps {
-  role: 'user' | 'assistant';
+  role: 'user' | 'assistant' | 'system';
   content: string;
   timestamp?: string;
 }

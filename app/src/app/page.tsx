@@ -7,9 +7,9 @@ const Problem = dynamic(() => import("@/components/sections/problem").then((m) =
 const Solution = dynamic(() => import("@/components/sections/solution").then((m) => m.Solution));
 const Features = dynamic(() => import("@/components/sections/features").then((m) => m.Features));
 const Walkthrough = dynamic(() => import("@/components/sections/walkthrough").then((m) => m.Walkthrough));
-const AiSection = dynamic(() => import("@/components/sections/ai-section").then((m) => m.AiSection));
+const AISection = dynamic(() => import("@/components/sections/ai-section").then((m) => m.AISection));
 const Pricing = dynamic(() => import("@/components/sections/pricing").then((m) => m.Pricing));
-const Cta = dynamic(() => import("@/components/sections/cta").then((m) => m.Cta));
+const CTA = dynamic(() => import("@/components/sections/cta").then((m) => m.CTA));
 
 export default function Home() {
   return (
@@ -21,9 +21,9 @@ export default function Home() {
         <Solution />
         <Features />
         <Walkthrough />
-        <AiSection />
+        <AISection />
         <Pricing />
-        <Cta />
+        <CTA />
       </main>
       <Footer />
     </>

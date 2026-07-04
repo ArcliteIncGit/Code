@@ -35,7 +35,7 @@ export default function StakingPage() {
         <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
           <Stat icon={Coins} label="$ARCL Staked" value="0.00" />
           <Stat icon={TrendingUp} label="Rewards Earned" value="0.00" accent="success" />
-          <Stat icon={Lock} label="Current Tier" value={<TierBadge tier={session.tier} />} />
+          <Stat icon={Lock} label="Current Tier" value={session.tier.charAt(0).toUpperCase() + session.tier.slice(1)} />
         </div>
 
         {/* Stake form */}

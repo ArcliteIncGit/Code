@@ -28,7 +28,7 @@ export default function DashboardPage() {
             <p className="truncate font-mono text-sm text-primary">{wallet.pubkey ?? "&mdash;"}</p>
           </div>
           <IconButton
-            aria-label="Copy wallet address"
+            label="Copy wallet address"
             variant="subtle"
             onClick={() => wallet.pubkey && navigator.clipboard.writeText(wallet.pubkey)}
           >
@@ -39,7 +39,7 @@ export default function DashboardPage() {
 
         {/* Stats */}
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <Stat icon={MessageSquare} label="Queries Today" value={session.queriesRemaining} hint="Remaining on your tier" />
+          <Stat icon={MessageSquare} label="Queries Today" value={String(session.queriesRemaining)} hint="Remaining on your tier" />
           <Stat icon={Coins} label="SOL Balance" value={wallet.balance.toFixed(2)} accent="success" />
           <Stat
             icon={Zap}

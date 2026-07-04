@@ -76,7 +76,7 @@ export default function ChatPage() {
         {isEmpty ? (
           <div className="flex h-full items-center justify-center">
             <div className="relative w-full max-w-lg text-center">
-              <EmberGlow className="left-1/2 top-0 h-40 w-72 -translate-x-1/2" pulse />
+              <EmberGlow className="left-1/2 top-0 h-40 w-72 -translate-x-1/2" />
               <div className="relative">
                 <div className="mx-auto flex size-14 items-center justify-center rounded-2xl border border-border bg-surface-card shadow-glow-sm">
                   <FlameMark className="size-8" />
@@ -107,7 +107,7 @@ export default function ChatPage() {
         ) : (
           <div className="mx-auto max-w-3xl space-y-5">
             {chat.messages.map((msg) => (
-              <ChatMessage key={msg.id} message={msg} />
+              <ChatMessage key={msg.id} role={msg.role} content={msg.content} />
             ))}
             <div ref={messagesEndRef} />
           </div>

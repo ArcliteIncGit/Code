@@ -41,7 +41,7 @@ export default function SettingsPage() {
                 <IconButton
                   size="sm"
                   variant="ghost"
-                  aria-label="Copy address"
+                  label="Copy address"
                   onClick={() => wallet.pubkey && navigator.clipboard.writeText(wallet.pubkey)}
                 >
                   <Copy />
@@ -94,7 +94,7 @@ export default function SettingsPage() {
                     <p className="text-sm text-primary">{key.name}</p>
                     <p className="font-mono text-xs text-muted">{key.prefix}&hellip;****</p>
                   </div>
-                  <IconButton variant="danger" aria-label={`Delete key ${key.name}`}>
+                  <IconButton variant="danger" label={`Delete key ${key.name}`}>
                     <Trash2 />
                   </IconButton>
                 </li>
