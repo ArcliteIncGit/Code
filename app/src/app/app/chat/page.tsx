@@ -8,7 +8,7 @@ import { ChatMessage } from "@/components/app/chat-message";
 import { ChatInput } from "@/components/app/chat-input";
 import { ModelSelector } from "@/components/app/model-selector";
 import { TierBadge } from "@/components/app/tier-badge";
-import { LogoMark } from "@/components/brand/logo";
+import { FlameMark } from "@/components/brand/logo";
 import { EmberGlow } from "@/components/brand/backgrounds";
 
 const suggestions = [
@@ -79,7 +79,7 @@ export default function ChatPage() {
               <EmberGlow className="left-1/2 top-0 h-40 w-72 -translate-x-1/2" pulse />
               <div className="relative">
                 <div className="mx-auto flex size-14 items-center justify-center rounded-2xl border border-border bg-surface-card shadow-glow-sm">
-                  <LogoMark className="size-8" />
+                  <FlameMark className="size-8" />
                 </div>
                 <h2 className="mt-6 text-xl font-semibold text-primary">Ask anything about Solana</h2>
                 <p className="mx-auto mt-2 max-w-sm text-sm text-secondary">
