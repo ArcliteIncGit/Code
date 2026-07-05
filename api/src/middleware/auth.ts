@@ -1,6 +1,6 @@
 import { Context, Next } from 'hono';
-import { verifyJWT, JWTPayload } from '../lib/jwt';
-import { AppError, ErrorCode } from '../lib/errors';
+import { verifyJWT, JWTPayload } from '../lib/jwt.js';
+import { AppError, ErrorCode } from '../lib/errors.js';
 
 declare module 'hono' {
   interface ContextVariableMap {

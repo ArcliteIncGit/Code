@@ -1,10 +1,10 @@
 import { Hono } from 'hono';
 import { z } from 'zod';
 import { eq } from 'drizzle-orm';
-import { db } from '../db/index';
-import { mcpTools } from '../db/schema';
-import { getQuote, buildSwapTx } from '../services/jupiter';
-import { AppError, ErrorCode } from '../lib/errors';
+import { db } from '../db/index.js';
+import { mcpTools } from '../db/schema.js';
+import { getQuote, buildSwapTx } from '../services/jupiter.js';
+import { AppError, ErrorCode } from '../lib/errors.js';
 
 const toolsRoutes = new Hono();
 

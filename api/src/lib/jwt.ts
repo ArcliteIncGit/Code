@@ -1,5 +1,5 @@
 import { SignJWT, jwtVerify } from 'jose';
-import { getEnv } from '../env';
+import { getEnv } from '../env.js';
 
 export interface JWTPayload {
   sub: string;

@@ -1,5 +1,5 @@
 import { Hono } from 'hono';
-import { getBalance, getTokens, getNFTs, getTxHistory } from '../services/solana';
+import { getBalance, getTokens, getNFTs, getTxHistory } from '../services/solana.js';
 
 const walletRoutes = new Hono();
 

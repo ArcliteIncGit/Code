@@ -1,5 +1,5 @@
 import { cors } from 'hono/cors';
-import { getEnv } from '../env';
+import { getEnv } from '../env.js';
 
 export function corsMiddleware() {
   const origins = getEnv().CORS_ORIGINS.split(',').map((s) => s.trim());

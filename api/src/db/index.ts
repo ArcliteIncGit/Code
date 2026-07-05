@@ -1,7 +1,7 @@
 import { drizzle } from 'drizzle-orm/postgres-js';
 import postgres from 'postgres';
-import { getEnv } from '../env';
-import * as schema from './schema';
+import { getEnv } from '../env.js';
+import * as schema from './schema.js';
 
 let _db: ReturnType<typeof drizzle> | null = null;
 

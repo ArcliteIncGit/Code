@@ -1,5 +1,5 @@
 import { Context, Next } from 'hono';
-import { AppError, ErrorCode } from '../lib/errors';
+import { AppError, ErrorCode } from '../lib/errors.js';
 
 const TIER_LIMITS: Record<string, number> = {
   free: 2,

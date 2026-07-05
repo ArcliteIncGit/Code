@@ -1,8 +1,8 @@
 import { Hono } from 'hono';
 import { z } from 'zod';
 import { eq } from 'drizzle-orm';
-import { db } from '../db/index';
-import { stakingRecords, wallets } from '../db/schema';
+import { db } from '../db/index.js';
+import { stakingRecords, wallets } from '../db/schema.js';
 
 const stakingRoutes = new Hono();
 

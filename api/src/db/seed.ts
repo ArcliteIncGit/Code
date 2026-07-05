@@ -1,5 +1,5 @@
-import { db } from './index';
-import { mcpTools } from './schema';
+import { db } from './index.js';
+import { mcpTools } from './schema.js';
 
 const tools = [
   {

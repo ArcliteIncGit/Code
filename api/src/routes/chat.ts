@@ -1,8 +1,8 @@
 import { Hono } from 'hono';
 import { streamSSE } from 'hono/streaming';
 import { z } from 'zod';
-import { streamInference } from '../services/inference';
-import { AppError, ErrorCode } from '../lib/errors';
+import { streamInference } from '../services/inference.js';
+import { AppError, ErrorCode } from '../lib/errors.js';
 
 const chatRoutes = new Hono();
 

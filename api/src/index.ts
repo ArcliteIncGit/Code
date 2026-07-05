@@ -1,17 +1,17 @@
 import { Hono } from 'hono';
 import { serve } from '@hono/node-server';
 import { secureHeaders } from 'hono/secure-headers';
-import { getEnv } from './env';
-import { corsMiddleware } from './middleware/cors';
-import { authMiddleware } from './middleware/auth';
-import { rateLimitMiddleware } from './middleware/rate-limit';
-import { AppError } from './lib/errors';
-import authRoutes from './routes/auth';
-import chatRoutes from './routes/chat';
-import walletRoutes from './routes/wallet';
-import toolsRoutes from './routes/tools';
-import stakingRoutes from './routes/staking';
-import userRoutes from './routes/user';
+import { getEnv } from './env.js';
+import { corsMiddleware } from './middleware/cors.js';
+import { authMiddleware } from './middleware/auth.js';
+import { rateLimitMiddleware } from './middleware/rate-limit.js';
+import { AppError } from './lib/errors.js';
+import authRoutes from './routes/auth.js';
+import chatRoutes from './routes/chat.js';
+import walletRoutes from './routes/wallet.js';
+import toolsRoutes from './routes/tools.js';
+import stakingRoutes from './routes/staking.js';
+import userRoutes from './routes/user.js';
 
 const app = new Hono();
 

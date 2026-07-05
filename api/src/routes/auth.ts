@@ -2,11 +2,11 @@ import { Hono } from 'hono';
 import { z } from 'zod';
 import { randomBytes } from 'crypto';
 import { eq } from 'drizzle-orm';
-import { db } from '../db/index';
-import { wallets, walletSessions } from '../db/schema';
-import { verifyEd25519Signature } from '../lib/crypto';
-import { signJWT } from '../lib/jwt';
-import { AppError, ErrorCode } from '../lib/errors';
+import { db } from '../db/index.js';
+import { wallets, walletSessions } from '../db/schema.js';
+import { verifyEd25519Signature } from '../lib/crypto.js';
+import { signJWT } from '../lib/jwt.js';
+import { AppError, ErrorCode } from '../lib/errors.js';
 
 const authRoutes = new Hono();
 
