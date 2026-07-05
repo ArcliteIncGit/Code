@@ -2,9 +2,11 @@
 
 import React from 'react';
 import Link from 'next/link';
+import { useWallet } from '@solana/wallet-adapter-react';
 import { FlameMark } from '../brand/logo';
 import { Button } from '../ui/button';
 import { TierBadge } from './tier-badge';
+import { useStore } from '@/lib/store';
 
 const navItems = [
   { label: 'Chat', href: '/app', icon: 'M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z' },
@@ -14,13 +16,23 @@ const navItems = [
 ];
 
 export function Sidebar() {
+  const { disconnect: disconnectWallet } = useWallet();
+  const { wallet, session, disconnect } = useStore();
+
+  async function handleDisconnect() {
+    await disconnectWallet();
+    disconnect();
+  }
+
   return (
     <aside className="flex h-full w-64 flex-col border-r border-border/40 bg-background">
       <div className="flex items-center gap-2 border-b border-border/40 px-6 py-4">
         <Link href="/" aria-label="ArcLite home">
           <FlameMark size={28} />
         </Link>
-        <span className="text-lg font-bold">ArcLite.</span>
+        <Link href="/" className="text-lg font-bold" aria-label="ArcLite home">
+          ArcLite
+        </Link>
       </div>
       <nav className="flex-1 space-y-1 px-3 py-4" aria-label="App navigation">
         {navItems.map((item) => (
@@ -39,12 +51,12 @@ export function Sidebar() {
       <div className="border-t border-border/40 p-4">
         <div className="mb-3 flex items-center justify-between">
           <span className="text-xs text-muted-foreground">Wallet</span>
-          <TierBadge tier="free" />
+          <TierBadge tier={session.tier} />
         </div>
         <div className="rounded-lg bg-muted px-3 py-2 text-xs text-muted-foreground">
-          7xK…3mP
+          {wallet.pubkey ? `${wallet.pubkey.slice(0, 4)}...${wallet.pubkey.slice(-4)}` : 'Not connected'}
         </div>
-        <Button variant="ghost" size="sm" className="mt-3 w-full">
+        <Button variant="ghost" size="sm" className="mt-3 w-full" onClick={handleDisconnect}>
           Disconnect
         </Button>
       </div>

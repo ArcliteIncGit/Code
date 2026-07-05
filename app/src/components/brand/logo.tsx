@@ -37,7 +37,7 @@ export function Logo({ className, showWordmark = true }: { className?: string; s
       <FlameMark size={32} />
       {showWordmark && (
         <span className="text-xl font-bold tracking-tight">
-          ArcLite.
+          ArcLite
         </span>
       )}
     </Link>

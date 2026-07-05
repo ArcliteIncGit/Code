@@ -64,7 +64,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-border/40 pt-8 sm:flex-row">
-          <p className="text-xs text-muted-foreground">&copy; {new Date().getFullYear()} ArcLite. All rights reserved.</p>
+          <p className="text-xs text-muted-foreground">&copy; {new Date().getFullYear()} ArcLite, all rights reserved.</p>
           <div className="flex items-center gap-4">
             {socialLinks.map((social) => (
               <a
