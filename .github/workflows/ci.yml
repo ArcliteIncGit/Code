@@ -11,6 +11,10 @@ jobs:
   app:
     name: App
     runs-on: ubuntu-latest
+    env:
+      NEXT_PUBLIC_SITE_URL: https://arclite.ink
+      NEXT_PUBLIC_API_URL: https://arclite-f81x.onrender.com
+      NEXT_PUBLIC_RPC_URL: https://api.mainnet-beta.solana.com
     defaults:
       run:
         working-directory: app
