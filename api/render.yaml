@@ -5,7 +5,7 @@ services:
     region: ohio
     buildCommand: npm install && npm run build
     startCommand: npm start
-    healthCheckPath: /
+    healthCheckPath: /health
     envVars:
       - key: DATABASE_URL
         sync: false
@@ -16,4 +16,6 @@ services:
       - key: INFERENCE_API_URL
         sync: false
       - key: REDIS_URL
+        sync: false
+      - key: CORS_ORIGINS
         sync: false

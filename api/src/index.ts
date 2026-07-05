@@ -1,5 +1,5 @@
 import { Hono } from 'hono';
-import { serve } from 'hono/node-server';
+import { serve } from '@hono/node-server';
 import { secureHeaders } from 'hono/secure-headers';
 import { getEnv } from './env';
 import { corsMiddleware } from './middleware/cors';
