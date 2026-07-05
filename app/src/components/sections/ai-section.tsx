@@ -7,22 +7,22 @@ import { Reveal } from '../ui/reveal';
 import { Stat } from '../ui/stat';
 
 const stats = [
-  { value: '7B', label: 'Parameter count' },
-  { value: '128K', label: 'Context window' },
-  { value: '<800ms', label: 'Avg inference time' },
-  { value: '10+', label: 'Supported protocols' },
+  { value: 'REST', label: 'API surface' },
+  { value: 'JWT', label: 'Auth model' },
+  { value: 'RPC', label: 'Solana context' },
+  { value: 'CORS', label: 'Origin controls' },
 ];
 
 const models = [
   {
     name: 'ArcLite Base',
-    description: 'Fine-tuned open-weight model for Solana-specific tasks — reads RPC, interprets instructions, executes transactions.',
+    description: 'Default assistant mode for Solana-specific tasks, wallet context, and API-backed workflows.',
     badge: 'Default',
   },
   {
     name: 'ArcLite Agent',
-    description: 'Autonomous agent variant that plans and executes multi-step on-chain workflows with wallet integration.',
-    badge: 'Coming Soon',
+    description: 'Agent-oriented workflow mode for multi-step Solana research and transaction preparation.',
+    badge: 'Preview',
   },
   {
     name: 'BYOM (Bring Your Own Model)',
@@ -38,7 +38,7 @@ export function AISection() {
         <SectionHeading
           eyebrow="AI Models"
           title="Open-weight intelligence for Solana"
-          description="Our models run on open-weight architectures with Solana-specific fine-tuning. No black boxes, no hidden data collection."
+          description="ArcLite connects wallet-authenticated sessions to Solana-aware AI workflows and server-side integrations."
         />
         <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {stats.map((stat, i) => (

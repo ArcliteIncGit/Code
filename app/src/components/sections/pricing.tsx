@@ -24,7 +24,7 @@ const tiers = [
     name: 'Pro',
     price: 'Stake $ARCL',
     description: 'Unlock full power for power users and developers.',
-    href: 'https://app.arclite.ink/stake',
+    href: 'https://app.arclite.ink/staking',
     featured: true,
     features: [
       'Unlimited AI queries',
@@ -58,7 +58,7 @@ export function Pricing() {
         <SectionHeading
           eyebrow="Pricing"
           title="AI that scales with you"
-          description="From free queries to enterprise-grade infrastructure — powered by $ARCL."
+          description="From free queries to staking-based access tiers powered by $ARCL."
         />
         <div className="mt-16 grid gap-8 lg:grid-cols-3">
           {tiers.map((tier, i) => (

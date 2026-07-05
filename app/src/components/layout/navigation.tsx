@@ -36,7 +36,7 @@ export function Navigation() {
         <div className="hidden items-center gap-3 md:flex">
           <ThemeToggle />
           <Button as="a" href="https://app.arclite.ink" target="_blank" rel="noopener noreferrer">
-            Get Started
+            Launch App
           </Button>
         </div>
 
@@ -75,7 +75,7 @@ export function Navigation() {
               </a>
             ))}
             <Button as="a" href="https://app.arclite.ink" target="_blank" rel="noopener noreferrer" className="mt-2">
-              Get Started
+              Launch App
             </Button>
           </div>
         </nav>

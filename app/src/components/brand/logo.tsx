@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 
 export function FlameMark({ className, size = 32 }: { className?: string; size?: number }) {
   return (
@@ -32,13 +33,13 @@ export function FlameMark({ className, size = 32 }: { className?: string; size?:
 
 export function Logo({ className, showWordmark = true }: { className?: string; showWordmark?: boolean }) {
   return (
-    <a href="/" className={`flex items-center gap-2 ${className || ''}`} aria-label="ArcLite home">
+    <Link href="/" className={`flex items-center gap-2 ${className || ''}`} aria-label="ArcLite home">
       <FlameMark size={32} />
       {showWordmark && (
         <span className="text-xl font-bold tracking-tight">
           ArcLite.
         </span>
       )}
-    </a>
+    </Link>
   );
 }

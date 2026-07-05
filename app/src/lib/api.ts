@@ -1,4 +1,6 @@
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000";
+import { publicEnv } from "./env";
+
+const API_URL = publicEnv.apiUrl;
 
 function getHeaders(jwt: string | null) {
   const h: Record<string, string> = { "Content-Type": "application/json" };

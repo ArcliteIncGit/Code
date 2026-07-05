@@ -12,9 +12,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "ArcLite — Privacy-First AI on Solana",
+  title: "ArcLite - Privacy-First AI on Solana",
   description:
-    "The AI assistant that lives on Solana. Zero data retention, sub-800ms inference, and native on-chain execution. Connect your wallet and ask anything.",
+    "A wallet-authenticated AI assistant for Solana workflows. Connect your wallet, query on-chain context, and work with privacy-first controls.",
   keywords: [
     "Solana AI",
     "privacy AI",
@@ -39,15 +39,15 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://arclite.ink",
     siteName: "ArcLite",
-    title: "ArcLite — Privacy-First AI on Solana",
+    title: "ArcLite - Privacy-First AI on Solana",
     description:
-      "Zero data retention, sub-800ms inference, and native on-chain execution. The AI that lives on Solana.",
+      "Wallet-authenticated AI assistance for Solana workflows with privacy-first controls.",
     images: [
       {
         url: "/og-image.svg",
         width: 1200,
         height: 630,
-        alt: "ArcLite — Privacy-First AI on Solana",
+        alt: "ArcLite - Privacy-First AI on Solana",
       },
     ],
   },
@@ -55,9 +55,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@arcliteink",
     creator: "@arcliteink",
-    title: "ArcLite — Privacy-First AI on Solana",
+    title: "ArcLite - Privacy-First AI on Solana",
     description:
-      "Zero data retention, sub-800ms inference, and native on-chain execution.",
+      "Wallet-authenticated AI assistance for Solana workflows with privacy-first controls.",
     images: ["/og-image.svg"],
   },
   robots: {
@@ -90,7 +90,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               applicationCategory: "FinanceApplication",
               operatingSystem: "Web",
               description:
-                "Privacy-first AI assistant built on Solana. Zero data retention, open-weight models, and native on-chain execution.",
+                "Privacy-first AI assistant built for Solana workflows with wallet-authenticated access.",
               url: "https://arclite.ink",
               offers: {
                 "@type": "Offer",

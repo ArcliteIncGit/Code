@@ -1,22 +1,19 @@
-"use client";
+import type { Metadata } from "next";
+import { ProtectedAppShell } from "@/components/app/protected-app-shell";
 
-import { useStore } from "@/lib/store";
-import { Sidebar } from "@/components/app/sidebar";
-import { WalletConnect } from "@/components/app/wallet-connect";
+export const metadata: Metadata = {
+  title: "ArcLite App",
+  description: "Wallet-authenticated ArcLite workspace for Solana AI workflows.",
+  alternates: {
+    canonical: "https://app.arclite.ink",
+  },
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: { index: false, follow: false },
+  },
+};
 
 export default function AppLayout({ children }: { children: React.ReactNode }) {
-  const { session } = useStore();
-
-  if (!session.jwt) {
-    return <WalletConnect />;
-  }
-
-  return (
-    <div className="flex h-screen overflow-hidden bg-surface">
-      <Sidebar />
-      <main id="main-content" className="flex-1 overflow-hidden">
-        {children}
-      </main>
-    </div>
-  );
+  return <ProtectedAppShell>{children}</ProtectedAppShell>;
 }

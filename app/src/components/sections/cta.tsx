@@ -15,8 +15,8 @@ export function CTA() {
             Ready to own your AI?
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Join thousands of users running AI natively on Solana. No data collection. No gatekeeping. Just
-            intelligence that works for you.
+            Connect your wallet and use ArcLite as a focused workspace for Solana research, chat, and
+            on-chain context.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Button as="a" href="https://app.arclite.ink" target="_blank" rel="noopener noreferrer" size="lg">

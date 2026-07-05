@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Link from 'next/link';
 import { FlameMark } from '../brand/logo';
 import { Button } from '../ui/button';
 import { TierBadge } from './tier-badge';
@@ -16,14 +17,14 @@ export function Sidebar() {
   return (
     <aside className="flex h-full w-64 flex-col border-r border-border/40 bg-background">
       <div className="flex items-center gap-2 border-b border-border/40 px-6 py-4">
-        <a href="/" aria-label="ArcLite home">
+        <Link href="/" aria-label="ArcLite home">
           <FlameMark size={28} />
-        </a>
+        </Link>
         <span className="text-lg font-bold">ArcLite.</span>
       </div>
       <nav className="flex-1 space-y-1 px-3 py-4" aria-label="App navigation">
         {navItems.map((item) => (
-          <a
+          <Link
             key={item.label}
             href={item.href}
             className="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
@@ -32,7 +33,7 @@ export function Sidebar() {
               <path d={item.icon} />
             </svg>
             {item.label}
-          </a>
+          </Link>
         ))}
       </nav>
       <div className="border-t border-border/40 p-4">

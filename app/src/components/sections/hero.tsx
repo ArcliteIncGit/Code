@@ -7,9 +7,9 @@ import { Container } from '../ui/container';
 import { EmberGlow } from '../brand/backgrounds';
 
 const trustItems = [
-  { label: 'Zero Data Retention', value: '0%' },
-  { label: 'Inference Speed', value: '<800ms' },
-  { label: 'Model Type', value: 'Open-Weight' },
+  { label: 'Access', value: 'Wallet' },
+  { label: 'Data Controls', value: 'Private' },
+  { label: 'Network', value: 'Solana' },
 ];
 
 function ChatMockup() {
@@ -21,7 +21,7 @@ function ChatMockup() {
           <div className="h-2.5 w-2.5 rounded-full bg-yellow-500/70" />
           <div className="h-2.5 w-2.5 rounded-full bg-green-500/70" />
         </div>
-        <span className="ml-2 text-xs text-muted-foreground">SolChat — connected to 7xK…3mP</span>
+        <span className="ml-2 text-xs text-muted-foreground">SolChat - connected to 7xK...3mP</span>
       </div>
       <div className="space-y-3 p-4">
         <div className="flex justify-start">
@@ -48,7 +48,7 @@ export function Hero() {
         <div className="mx-auto max-w-3xl text-center">
           <div className="mb-6 flex justify-center">
             <Badge variant="accent" size="lg">
-              Now live on Solana Mainnet
+              Built for Solana workflows
             </Badge>
           </div>
           <h1
@@ -61,7 +61,7 @@ export function Hero() {
           </h1>
           <p className="mt-6 text-lg text-muted-foreground sm:text-xl">
             Your privacy-first, on-chain AI assistant. Execute smart contracts, analyze protocols, and
-            interact with Solana — all in natural language.
+            interact with Solana in natural language.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Button as="a" href="https://app.arclite.ink" target="_blank" rel="noopener noreferrer" size="lg">

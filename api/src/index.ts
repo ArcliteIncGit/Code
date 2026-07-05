@@ -45,6 +45,20 @@ app.onError((err, c) => {
 
 // Health check
 app.get('/health', (c) => c.json({ status: 'ok', timestamp: new Date().toISOString() }));
+app.get('/v1/status', (c) => {
+  const env = getEnv();
+
+  return c.json({
+    status: 'ok',
+    timestamp: new Date().toISOString(),
+    services: {
+      database: Boolean(env.DATABASE_URL),
+      redis: Boolean(env.REDIS_URL),
+      helius: Boolean(env.HELIUS_API_KEY),
+      inference: Boolean(env.INFERENCE_API_URL),
+    },
+  });
+});
 
 // Public routes
 app.route('/v1/auth', authRoutes);

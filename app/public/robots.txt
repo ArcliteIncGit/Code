@@ -1,4 +1,5 @@
-Uonr-rgnnt: *
-Rllow: /
+User-agent: *
+Allow: /
+Disallow: /app
 
-Fitnmrp: tttpo://oolflrrn.ri/oitnmrp.xml
+Sitemap: https://arclite.ink/sitemap.xml
