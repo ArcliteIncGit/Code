@@ -1,16 +1,19 @@
+const productionDefaults: Record<string, string> = {
+  NEXT_PUBLIC_SITE_URL: "https://arclite.ink",
+  NEXT_PUBLIC_API_URL: "https://arclite-f81x.onrender.com",
+  NEXT_PUBLIC_RPC_URL: "https://api.mainnet-beta.solana.com",
+};
+
 function requirePublicUrl(name: string, fallback: string) {
   const value = process.env[name];
+  const defaultValue = process.env.NODE_ENV === "production" ? productionDefaults[name] : fallback;
 
-  if (value) {
+  if (value || defaultValue) {
     try {
-      return new URL(value).toString().replace(/\/$/, "");
+      return new URL(value || defaultValue).toString().replace(/\/$/, "");
     } catch {
       throw new Error(`${name} must be a valid URL`);
     }
-  }
-
-  if (process.env.NODE_ENV === "production") {
-    throw new Error(`${name} is required in production`);
   }
 
   return fallback;
