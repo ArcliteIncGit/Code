@@ -18,20 +18,7 @@ arcliteink/arclite
 | `https://www.arclite.ink` | Redirect to `https://arclite.ink` | Permanent redirect |
 | `https://docs.arclite.ink` | Next.js `/docs` route on Vercel | Host-aware middleware rewrites docs traffic |
 | `https://app.arclite.ink` | Next.js `/app` routes on Vercel | Private routes are noindexed |
-| `https://arclite-f81x.onrender.com` | Render `api/` service | `/health` and `/v1/status` expose health/status |
-
-## DNS
-
-Vercel currently reports the authoritative nameservers for `arclite.ink` as Cloudflare (`elaine.ns.cloudflare.com` and `nash.ns.cloudflare.com`). Configure the following records wherever DNS is actually managed. Keep proxying disabled for these records when using Cloudflare.
-
-| Type | Host | Value |
-| --- | --- | --- |
-| `CNAME` | `@` | `cce647a9714010db.vercel-dns-017.com` |
-| `CNAME` | `www` | `cce647a9714010db.vercel-dns-017.com` |
-| `CNAME` | `app` | `cce647a9714010db.vercel-dns-017.com` |
-| `CNAME` | `docs` | `cce647a9714010db.vercel-dns-017.com` |
-
-If the domain is moved back to Namecheap BasicDNS, use Vercel's fallback apex `A` record `76.76.21.21` and `CNAME` records to `cname.vercel-dns.com`. Remove parking records only after Vercel shows the expected DNS configuration.
+| `https://api.arclite.ink` | Render `api/` service | `/health` and `/v1/status` expose health/status |
 
 ## Environment Variables
 
@@ -39,7 +26,7 @@ If the domain is moved back to Namecheap BasicDNS, use Vercel's fallback apex `A
 
 ```env
 NEXT_PUBLIC_SITE_URL=https://arclite.ink
-NEXT_PUBLIC_API_URL=https://arclite-f81x.onrender.com
+NEXT_PUBLIC_API_URL=http://localhost:4000
 NEXT_PUBLIC_RPC_URL=https://api.mainnet-beta.solana.com
 ```
 
@@ -53,7 +40,7 @@ HELIUS_RPC_URL=https://mainnet.helius-rpc.com/?api-key=your-helius-api-key
 INFERENCE_API_URL=https://your-inference-provider.example/v1
 INFERENCE_API_KEY=
 REDIS_URL=redis://user:password@host:6379
-CORS_ORIGINS=https://arclite.ink,https://www.arclite.ink,https://docs.arclite.ink,https://app.arclite.ink
+CORS_ORIGINS=http://localhost:3000
 ```
 
 ## Local Validation

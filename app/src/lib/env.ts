@@ -1,6 +1,6 @@
 const productionDefaults: Record<string, string> = {
   NEXT_PUBLIC_SITE_URL: "https://arclite.ink",
-  NEXT_PUBLIC_API_URL: "https://arclite-f81x.onrender.com",
+  NEXT_PUBLIC_API_URL: "http://localhost:4000",
   NEXT_PUBLIC_RPC_URL: "https://api.mainnet-beta.solana.com",
 };
 

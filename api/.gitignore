@@ -3,3 +3,6 @@ dist/
 .env
 *.tsbuildinfo
 *.log
+
+# DB migration metadata (regenerated on deploy)
+drizzle/meta/
